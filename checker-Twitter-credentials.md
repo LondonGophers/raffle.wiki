@@ -1,4 +1,4 @@
-To use the [`checker`](https://github.com/go-london-user-group/raffle/tree/master/checker) you will need Twitter API credentials. For that you need to [apply for a Twitter Developer account](https://developer.twitter.com/en/apply-for-access).
+To use the [`checker`](https://github.com/go-london-user-group/raffle/tree/master/checker) you will need Twitter API credentials, and for that you need to [apply for a Twitter Developer account](https://developer.twitter.com/en/apply-for-access).
 
 When we, London Gophers, were applying for an account, we were asked to justify our reasons. A proposed justification can be found [below](#Meetup-Twitter-Developer-Justification), as can [our original justification](#Original-London-Gophers-Twitter-Developer-Justification) to Twitter.
 
